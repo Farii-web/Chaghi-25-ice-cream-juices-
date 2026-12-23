@@ -1,0 +1,6 @@
+{
+  "name": "Chaghi 25 Ice Cream & Juices Parlor",
+  "description": "Official website for Chaghi 25 Ice Cream & Juices Parlor on Kotwali Road, opposite GC University, Santpura, Faisalabad. Separate Family Hall available.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
