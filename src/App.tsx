@@ -11,6 +11,7 @@ import { HeroSection } from './components/HeroSection';
 import { LocationContactSection } from './components/LocationContactSection';
 import { MenuSection } from './components/MenuSection';
 import { Navbar } from './components/Navbar';
+import { ReviewsSection } from './components/ReviewsSection';
 import { SpotlightCarousel } from './components/SpotlightCarousel';
 
 export default function App() {
@@ -23,6 +24,7 @@ export default function App() {
         <SpotlightCarousel />
         <MenuSection />
         <FamilyHallSection />
+        <ReviewsSection />
         <LocationContactSection />
       </main>
       <Footer />

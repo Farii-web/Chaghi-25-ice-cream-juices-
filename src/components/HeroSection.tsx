@@ -89,48 +89,6 @@ export function HeroSection() {
           </div>
         </div>
       </div>
-
-      {/* Full-width 4-column info strip below the hero banner */}
-      <div className="border-b border-hairline bg-canvas">
-        <div className="mx-auto grid max-w-6xl grid-cols-1 gap-6 px-4 py-6 sm:grid-cols-2 sm:px-6 lg:grid-cols-4 lg:gap-8 lg:px-8">
-          <div>
-            <p className="text-xs font-medium text-ink-muted">Location</p>
-            <a
-              href={PARLOR_INFO.mapsUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="mt-1 inline-flex items-center gap-1 text-sm font-semibold text-espresso-900 underline decoration-cobalt-600/45 underline-offset-2 transition-colors hover:text-cobalt-700"
-            >
-              <MapPin className="h-3.5 w-3.5 shrink-0 text-cobalt-700" aria-hidden="true" />
-              <span>Opposite GC University, Kotwali Rd</span>
-            </a>
-          </div>
-
-          <div>
-            <p className="text-xs font-medium text-ink-muted">Seating</p>
-            <p className="mt-1 text-sm font-semibold text-espresso-900">
-              Separate Family Hall
-            </p>
-          </div>
-
-          <div>
-            <p className="text-xs font-medium text-ink-muted">Phone Number</p>
-            <a
-              href={`tel:${PARLOR_INFO.phoneRaw}`}
-              className="mt-1 inline-block text-sm font-semibold text-espresso-900 tabular-nums hover:text-cobalt-700 transition-colors"
-            >
-              {PARLOR_INFO.phoneDisplay}
-            </a>
-          </div>
-
-          <div>
-            <p className="text-xs font-medium text-ink-muted">Specialties</p>
-            <p className="mt-1 text-sm font-semibold text-espresso-900">
-              Ice Cream, Juices &amp; Milk Shakes
-            </p>
-          </div>
-        </div>
-      </div>
     </section>
   );
 }

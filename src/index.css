@@ -71,6 +71,17 @@
   animation-play-state: paused;
 }
 
+.animate-reviews-marquee {
+  display: flex;
+  width: max-content;
+  animation: chaghi-marquee 38s linear infinite;
+}
+
+.reviews-marquee-wrapper:hover .animate-reviews-marquee,
+.reviews-marquee-wrapper:focus-within .animate-reviews-marquee {
+  animation-play-state: paused;
+}
+
 .no-scrollbar::-webkit-scrollbar {
   display: none;
 }
